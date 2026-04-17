@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+pydantic
+pydantic-settings
+pyodbc
+redis
+python-jose[cryptography]
+python-multipart
+cryptography
+numpy
+pandas
+librosa
+torch
+transformers
